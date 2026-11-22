@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Gautham R Vanjre — Full Stack AI Engineer</title>
+  <desc id="desc">Building web applications, voice AI agents, and blockchain experiences.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#93c5fd" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#grid)"/>
+  <rect x="52" y="53" width="40" height="4" rx="2" fill="#60a5fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="52" y="108" fill="#f8fafc" font-size="38" font-weight="700">Gautham R Vanjre</text>
+    <text x="52" y="153" fill="#93c5fd" font-size="26" font-weight="600">Full Stack AI Engineer</text>
+    <text x="52" y="207" fill="#cbd5e1" font-size="18">Web applications · Voice AI agents · Blockchain</text>
+  </g>
+  <g fill="none" stroke="#60a5fa" stroke-width="2" opacity=".65">
+    <rect x="929" y="65" width="180" height="150" rx="20"/>
+    <path d="M955 140h8m10-20v40m12-62v84m12-48v12m12-65v118m12-89v60m12-35v10m12-46v82m12-58v34m12-22h10" stroke-linecap="round"/>
+    <circle cx="1109" cy="65" r="6" fill="#93c5fd" stroke="#172554" stroke-width="4"/>
+  </g>
+</svg>

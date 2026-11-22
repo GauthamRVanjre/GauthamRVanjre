@@ -1,145 +1,100 @@
-<h1 align="center">Hi 👋, I'm Gautham R Vanjre</h1>
-<h3 align="center">A passionate Fullstack developer from India with more than 2 years of experience in the dynamic world of software development. Throughout my journey, I've successfully delivered multiple industrial projects, showcasing my dedication to creating robust and scalable solutions.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gauthamrvanjre&label=Profile%20views&color=0e75b6&style=flat" alt="gauthamrvanjre" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gauthamrvanjre" alt="gauthamrvanjre" /></a> </p>
-
-- 🔭 I’m currently working on **Resume Parser**
-
-- 🌱 I’m currently learning **Generative AI and Docker**
-
-- 👨‍💻 All of my projects are available at [GitHub](https://github.com/GauthamRVanjre)
-
-- 📝 I sometimes write articles on [Hashnode](https://gautham10.hashnode.dev/)
-
-- 💬 Ask me about **React, Next.js, React Native, Prisma, AI, Solidity**
-
-- 📫 How to reach me **vanjregautham@gmail.com**
-
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1j916egacBFCWvEe0D30A5y7LWG-hGJV5/view?usp=sharing)
-
-- ⚡ Fun fact **🌍 Wanderlust Explorer ✈️**
-
-<h3 align="left">Socials:</h3>
-<p align="left">
-<a href="https://codepen.io/gauthamrv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/gauthamrv" height="30" width="40" /></a>
-<a href="https://twitter.com/vanjregautham1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vanjregautham1" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gautham-r-vanjre-72b858228/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gautham-r-vanjre-72b858228/" height="30" width="40" /></a>
-<a href="https://gautham10.hashnode.dev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="https://gautham10.hashnode.dev/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vanjregautham" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vanjregautham" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Gautham R Vanjre — Full Stack AI Engineer. Web applications, voice AI agents, and blockchain." width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<h3 align="left">Libraries:</h3>
-<p align="left">
-  <a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer">
-    <img src="https://shadcn.com/logo.png" alt="shadcn" width="40" height="40"/>
-  </a>
-  <a href="https://ant.design/" target="_blank" rel="noreferrer">
-    <img src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" alt="ant design" width="40" height="40"/>
-  </a>
-  <a href="https://chakra-ui.com/" target="_blank" rel="noreferrer">
-    <img src="https://chakra-ui.com/logo.svg" alt="chakra ui" width="40" height="40"/>
-  </a>
-  <a href="https://www.radix-ui.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.radix-ui.com/logo.svg" alt="radix ui" width="40" height="40"/>
-  </a>
-</p>
-<h3 align="left">Languages:</h3>
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://soliditylang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" alt="solidity" width="40" height="40"/>
-  </a>
+<h1 align="center">Gautham R Vanjre</h1>
+<h3 align="center">Full Stack AI Engineer</h3>
+
+<p align="center">
+  Nearly three years of experience building web applications.<br />
+  Now focused on voice AI agents and applications that turn conversations into actions.
 </p>
 
-<h3 align="left">Frontend Development:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/>
-  </a>
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
-  </a>
+<p align="center">
+  <a href="https://gautham-vanjre.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/gautham-r-vanjre-72b858228/"><img src="https://img.shields.io/badge/LinkedIn-1E40AF?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:vanjregautham@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square" alt="Email Gautham" /></a>
+  <a href="https://gautham10.hashnode.dev/"><img src="https://img.shields.io/badge/Technical_Writing-334155?style=flat-square" alt="Technical writing on Hashnode" /></a>
 </p>
 
-<h3 align="left">Backend Development:</h3>
-<p align="left">
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
+## Current focus
+
+- **Building:** Doc Care, a voice-powered appointment booking prototype that connects conversation, tools, and saved bookings.
+- **Learning:** AI agents, tool calling, agentic workflows, and Docker.
+- **Exploring:** Generative AI applications and blockchain integrations.
+
+## Featured work
+
+### Doc Care · Voice AI appointment agent
+
+A patient-facing hackathon prototype that moves from a spoken request to a saved appointment. Patients find available slots by voice, review the details, and explicitly approve the booking on screen.
+
+- Agora Conversational AI with Murf Falcon text-to-speech.
+- Tool calls for doctor lookup, availability, and appointment selection.
+- Server-side booking persistence with explicit approval and retry safeguards.
+
+**Built with:** Next.js · TypeScript · Agora · Murf · SQLite
+
+[Explore Doc Care →](https://github.com/GauthamRVanjre/doctor-appointment-booking)
+
+<sub>Prototype using fictional appointments; no real clinic calendar integration.</sub>
+
+### DecentraFiverr · Decentralized freelance marketplace
+
+A completed blockchain project connecting a React application with Solidity escrow contracts and IPFS storage. Clients fund jobs in ETH, freelancers submit deliverables, and clients release payment through the contract.
+
+- Wallet connection and contract interactions with RainbowKit, wagmi, and viem.
+- Job requirements and deliverables stored through IPFS and Pinata.
+- Chainlink ETH/USD price feeds and a Sepolia testnet deployment.
+
+**Built with:** React · TypeScript · Solidity · Tailwind CSS · IPFS · Chainlink
+
+[Explore DecentraFiverr →](https://github.com/GauthamRVanjre/Decentralized-Fiverr)
+
+### AI Ticket Managing Agent · Support ticket triage
+
+An AI-assisted support desk with a React frontend and an Express backend. A Gemini-powered agent analyzes incoming tickets, suggests priorities and technical notes, and identifies the skills needed to handle each issue.
+
+- Event-driven ticket processing using Inngest and AgentKit.
+- Skill-based moderator assignment with an admin fallback.
+- Separate user, moderator, and admin views.
+
+**Built with:** React · Node.js · Express · MongoDB · Gemini · Inngest
+
+[Explore AI Ticket Managing Agent →](https://github.com/GauthamRVanjre/AI-ticket-managing-agent)
+
+## More recent projects
+
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| [**Resume Parser**](https://github.com/GauthamRVanjre/Resume-parser) | PDF resume upload and AI analysis against a job description, with guest and authenticated flows. | React · Express · Hugging Face · Supabase |
+| [**AI Thumbnail Generator**](https://github.com/GauthamRVanjre/Thumbnail-generator) | A Python backend for concurrent thumbnail generation in multiple styles, with job status tracking and image uploads. | Python · OpenAI · SQLModel · ImageKit |
+
+## Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-1E40AF?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-1E40AF?style=flat-square" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-334155?style=flat-square" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-334155?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/Solidity-334155?style=flat-square" alt="Solidity" />
 </p>
 
-<h3 align="left">Database:</h3>
-<p align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://redis.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>
-  </a>
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| Web & mobile | React, Next.js, React Native, TypeScript, Tailwind CSS |
+| Backend & data | Node.js, Express, Python, Prisma, MongoDB, Supabase, SQLite |
+| AI applications | Agora Conversational AI, Murf, Gemini, Inngest AgentKit, OpenAI, Hugging Face |
+| Blockchain | Solidity, wagmi, viem, RainbowKit, IPFS, Chainlink |
 
-<h3 align="left">Tools & Others:</h3>
-<p align="left">
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  <a href="https://jestjs.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/>
-  </a>
-</p>
+## Earlier work
 
-<p><img align="left"  src="https://github-readme-stats.vercel.app/api/top-langs?username=gauthamrvanjre&show_icons=true&locale=en&layout=compact" alt="gauthamrvanjre" /></p>
+- [**The Crown Society**](https://github.com/GauthamRVanjre/crown-app) — A freelance client application with authentication, search, and customer data management.
+- [**AI NFT Minting Dapp**](https://github.com/GauthamRVanjre/AI-NFT-Minting-dapp) — Generate images from prompts and mint them as NFTs.
 
-<p style="margin-top: 2rem">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gauthamrvanjre&show_icons=true&locale=en" alt="gauthamrvanjre" /></p>
+## Connect
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gauthamrvanjre&" alt="gauthamrvanjre" /></p>
+Interested in full-stack applications, voice AI, or blockchain? Reach me at [vanjregautham@gmail.com](mailto:vanjregautham@gmail.com).
+
+[Portfolio](https://gautham-vanjre.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gautham-r-vanjre-72b858228/) · [Hashnode](https://gautham10.hashnode.dev/)
