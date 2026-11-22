@@ -93,6 +93,26 @@ An AI-assisted support desk with a React frontend and an Express backend. A Gemi
 - [**The Crown Society**](https://github.com/GauthamRVanjre/crown-app) — A freelance client application with authentication, search, and customer data management.
 - [**AI NFT Minting Dapp**](https://github.com/GauthamRVanjre/AI-NFT-Minting-dapp) — Generate images from prompts and mint them as NFTs.
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/GauthamRVanjre">
+    <img src="https://github-readme-stats.vercel.app/api?username=GauthamRVanjre&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=93C5FD&amp;icon_color=60A5FA&amp;text_color=CBD5E1" alt="Gautham's GitHub statistics" width="495" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/GauthamRVanjre">
+    <img src="https://streak-stats.demolab.com/?user=GauthamRVanjre&amp;hide_border=true&amp;background=0F172A&amp;ring=60A5FA&amp;fire=60A5FA&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;currStreakLabel=93C5FD&amp;sideLabels=CBD5E1&amp;dates=94A3B8" alt="Total contributions, current contribution streak, and longest streak" width="495" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/GauthamRVanjre">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauthamRVanjre&amp;layout=compact&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=93C5FD&amp;text_color=CBD5E1" alt="Most used languages across Gautham's GitHub repositories" width="400" />
+  </a>
+</p>
+
 ## Connect
 
 Interested in full-stack applications, voice AI, or blockchain? Reach me at [vanjregautham@gmail.com](mailto:vanjregautham@gmail.com).
