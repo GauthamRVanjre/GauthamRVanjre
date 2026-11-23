@@ -19,7 +19,7 @@
 
 ## Current focus
 
-- **Building:** Doc Care, a voice-powered appointment booking prototype that connects conversation, tools, and saved bookings.
+- **Completed:** Doc Care, a voice-powered appointment booking application that connects conversation, tools, and saved bookings.
 - **Learning:** AI agents, tool calling, agentic workflows, and Docker.
 - **Exploring:** Generative AI applications and blockchain integrations.
 
@@ -27,17 +27,17 @@
 
 ### Doc Care · Voice AI appointment agent
 
-A patient-facing hackathon prototype that moves from a spoken request to a saved appointment. Patients find available slots by voice, review the details, and explicitly approve the booking on screen.
+A completed patient-facing hackathon project that moves from a spoken request to a saved appointment. Patients find available slots by voice, review the details, and explicitly approve the booking on screen.
 
 - Agora Conversational AI with Murf Falcon text-to-speech.
 - Tool calls for doctor lookup, availability, and appointment selection.
 - Server-side booking persistence with explicit approval and retry safeguards.
 
-**Built with:** Next.js · TypeScript · Agora · Murf · SQLite
+**Built with:** Next.js · TypeScript · Agora · Murf · Supabase Postgres
 
 [Explore Doc Care →](https://github.com/GauthamRVanjre/doctor-appointment-booking)
 
-<sub>Prototype using fictional appointments; no real clinic calendar integration.</sub>
+<sub>Completed hackathon project using fictional appointments; no real clinic calendar integration.</sub>
 
 ### DecentraFiverr · Decentralized freelance marketplace
 
@@ -67,7 +67,6 @@ An AI-assisted support desk with a React frontend and an Express backend. A Gemi
 
 | Project | What I built | Stack |
 | :--- | :--- | :--- |
-| [**Resume Parser**](https://github.com/GauthamRVanjre/Resume-parser) | PDF resume upload and AI analysis against a job description, with guest and authenticated flows. | React · Express · Hugging Face · Supabase |
 | [**AI Thumbnail Generator**](https://github.com/GauthamRVanjre/Thumbnail-generator) | A Python backend for concurrent thumbnail generation in multiple styles, with job status tracking and image uploads. | Python · OpenAI · SQLModel · ImageKit |
 
 ## Technologies
