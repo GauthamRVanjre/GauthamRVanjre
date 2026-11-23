@@ -51,17 +51,19 @@ A completed blockchain project connecting a React application with Solidity escr
 
 [Explore DecentraFiverr →](https://github.com/GauthamRVanjre/Decentralized-Fiverr)
 
-### AI Ticket Managing Agent · Support ticket triage
+### Brew Haven · Coffee ordering dApp
 
-An AI-assisted support desk with a React frontend and an Express backend. A Gemini-powered agent analyzes incoming tickets, suggests priorities and technical notes, and identifies the skills needed to handle each issue.
+A coffee-ordering application on Ethereum Sepolia. Visitors connect a wallet, choose items, and pay with test ETH. Each purchase records the buyer, items, amount, and timestamp on-chain.
 
-- Event-driven ticket processing using Inngest and AgentKit.
-- Skill-based moderator assignment with an admin fallback.
-- Separate user, moderator, and admin views.
+- Menu and shopping cart connected to a Solidity smart contract.
+- Wallet connection with RainbowKit and contract interactions through wagmi and viem.
+- A Sippers page displaying purchase history read from the contract.
 
-**Built with:** React · Node.js · Express · MongoDB · Gemini · Inngest
+**Built with:** React · TypeScript · Solidity · Hardhat · RainbowKit · wagmi · viem
 
-[Explore AI Ticket Managing Agent →](https://github.com/GauthamRVanjre/AI-ticket-managing-agent)
+[Explore Brew Haven →](https://github.com/GauthamRVanjre/Coffee-dapp) · [Demo →](https://coffee-dapp-ten.vercel.app/)
+
+<sub>Ethereum Sepolia testnet demonstration; uses test ETH.</sub>
 
 ## More recent projects
 
