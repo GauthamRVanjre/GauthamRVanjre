@@ -39,6 +39,16 @@ A completed patient-facing hackathon project that moves from a spoken request to
 
 <sub>Completed hackathon project using fictional appointments; no real clinic calendar integration.</sub>
 
+### Paper Companion · AI research paper guides
+
+A reading companion for people working through their first AI papers. The library includes 10 curated guides with plain-English reading cards, worked examples, paper-specific glossaries, and short comprehension quizzes. Each card links back to the relevant section of the original paper.
+
+The static site validates its prepared JSON guides at build time and serves them without live LLM calls.
+
+**Built with:** React · TypeScript · Tailwind CSS · Vite
+
+[Source code →](https://github.com/GauthamRVanjre/research-paper-website) · [Live demo →](https://research-paper-website-theta.vercel.app/)
+
 ### DecentraFiverr · Decentralized freelance marketplace
 
 A completed blockchain project connecting a React application with Solidity escrow contracts and IPFS storage. Clients fund jobs in ETH, freelancers submit deliverables, and clients release payment through the contract.
