@@ -39,6 +39,20 @@ A completed patient-facing hackathon project that moves from a spoken request to
 
 <sub>Completed hackathon project using fictional appointments; no real clinic calendar integration.</sub>
 
+### Ask PDF · Document Q&A with page citations
+
+Upload text-based PDFs, ask questions across them, and jump directly to the cited page in the built-in viewer.
+
+- PDF.js extracts text in the browser and preserves physical page numbers. Supabase Edge Functions chunk the text, generate Gemini embeddings, and retrieve relevant passages from Postgres with pgvector.
+- Gemini answers from the retrieved passages. The backend validates citations against the source text and can ask for clarification or decline when evidence is insufficient.
+- A 20-case staging eval suite across three PDFs checks answer grounding, citation accuracy, clarification, and abstention through automated checks and human review.
+
+**Built with:** React · TypeScript · Vite · PDF.js · Supabase Edge Functions · Postgres/pgvector · Gemini
+
+[Source code →](https://github.com/GauthamRVanjre/pdf-chat/tree/development) · [Staging eval report →](https://github.com/GauthamRVanjre/pdf-chat/blob/development/evals/staging-baseline.md) · [Production URL →](https://pdf-chat-taupe.vercel.app/)
+
+<sub>Ask PDF is pending release on the production URL.</sub>
+
 ### Paper Companion · AI research paper guides
 
 A reading companion for people working through their first AI papers. The library includes 10 curated guides with plain-English reading cards, worked examples, paper-specific glossaries, and short comprehension quizzes. Each card links back to the relevant section of the original paper.
